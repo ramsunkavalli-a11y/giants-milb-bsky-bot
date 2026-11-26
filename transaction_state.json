@@ -2,42 +2,6 @@
   "bootstrapped": true,
   "recent_events": [
     {
-      "effective_date": "2026-08-19",
-      "event_key": "2026-08-19|681924|il_activated|0|3410|richmond flying squirrels activated rhp r.j. dabovich from 60-day injured list",
-      "from_team": "",
-      "player": "R.J. Dabovich",
-      "post_text": "Richmond\n\u2022 activated RHP R.J. Dabovich from the 60-day IL.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mthvfc73qm2h",
-      "recorded_at": "2026-08-19T23:34:00.446020+00:00",
-      "to_team": "Double-A Richmond",
-      "transaction_id": 938520,
-      "type": "il_activated"
-    },
-    {
-      "effective_date": "2026-08-19",
-      "event_key": "2026-08-19|807275|assignment|408|461|3b dalton wentz assigned to eugene emeralds from acl giants",
-      "from_team": "ACL Giants",
-      "player": "Dalton Wentz",
-      "post_text": "Eugene\n\u2022 3B Dalton Wentz \u2192 High-A Eugene from ACL Giants.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mti4wdvpzb2x",
-      "recorded_at": "2026-08-20T01:48:48.840208+00:00",
-      "to_team": "High-A Eugene",
-      "transaction_id": 938537,
-      "type": "assignment"
-    },
-    {
-      "effective_date": "2026-08-19",
-      "event_key": "2026-08-19|821640|il_placed|0|2134|dsl giants black placed rhp elkyns villarreal on 7-day injured list",
-      "from_team": "",
-      "player": "Elkyns Villarreal",
-      "post_text": "DSL Giants\n\u2022 placed RHP Elkyns Villarreal on the 7-day IL.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtjcvybilc2h",
-      "recorded_at": "2026-08-20T13:08:38.837059+00:00",
-      "to_team": "DSL Giants",
-      "transaction_id": 938539,
-      "type": "il_placed"
-    },
-    {
       "effective_date": "2026-08-20",
       "event_key": "2026-08-20|665665|recalled|105|137|san francisco giants recalled lhp reiver sanmartin from sacramento river cats",
       "from_team": "Triple-A Sacramento",
@@ -2400,6 +2364,42 @@
       "to_team": "ACL Giants",
       "transaction_id": 950792,
       "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-26",
+      "event_key": "2026-11-26|682674|assignment|0|105|lf victor bericoto assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Victor Bericoto",
+      "post_text": "Sacramento\n\u2022 LF Victor Bericoto \u2192 Triple-A Sacramento.\n\u2022 CF Kenedy Corona \u2192 Triple-A Sacramento.\n\u2022 LHP Erik Rivera \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n37x6jwbz62c",
+      "recorded_at": "2026-11-26T15:06:16.262426+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951215,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-26",
+      "event_key": "2026-11-26|685744|assignment|0|105|cf kenedy corona assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Kenedy Corona",
+      "post_text": "Sacramento\n\u2022 LF Victor Bericoto \u2192 Triple-A Sacramento.\n\u2022 CF Kenedy Corona \u2192 Triple-A Sacramento.\n\u2022 LHP Erik Rivera \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n37x6jwbz62c",
+      "recorded_at": "2026-11-26T15:06:16.262444+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951218,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-26",
+      "event_key": "2026-11-26|682992|assignment|0|105|lhp erik rivera assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Erik Rivera",
+      "post_text": "Sacramento\n\u2022 LF Victor Bericoto \u2192 Triple-A Sacramento.\n\u2022 CF Kenedy Corona \u2192 Triple-A Sacramento.\n\u2022 LHP Erik Rivera \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n37x6jwbz62c",
+      "recorded_at": "2026-11-26T15:06:16.262447+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951220,
+      "type": "assignment"
     }
   ],
   "seen_event_keys": [
@@ -2452,7 +2452,10 @@
     "2026-11-17|700248|selected|3410|137|san francisco giants selected contract of rhp marty gair from richmond flying squirrels",
     "2026-11-17|700649|selected|3410|137|san francisco giants selected contract of lhp henry lalane from richmond flying squirrels",
     "2026-11-17|701241|selected|461|137|san francisco giants selected contract of rhp josh bostick from eugene emeralds",
-    "2026-11-20|814006|assignment|0|408|rhp cole stokes assigned to acl giants"
+    "2026-11-20|814006|assignment|0|408|rhp cole stokes assigned to acl giants",
+    "2026-11-26|682674|assignment|0|105|lf victor bericoto assigned to sacramento river cats",
+    "2026-11-26|682992|assignment|0|105|lhp erik rivera assigned to sacramento river cats",
+    "2026-11-26|685744|assignment|0|105|cf kenedy corona assigned to sacramento river cats"
   ],
   "seen_transaction_ids": [
     928051,
@@ -2831,7 +2834,10 @@
     950506,
     950507,
     950663,
-    950792
+    950792,
+    951215,
+    951218,
+    951220
   ],
-  "updated_at": "2026-11-21T01:28:06.033232+00:00"
+  "updated_at": "2026-11-26T15:06:16.262486+00:00"
 }
