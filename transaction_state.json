@@ -2,102 +2,6 @@
   "bootstrapped": true,
   "recent_events": [
     {
-      "effective_date": "2026-08-20",
-      "event_key": "2026-08-20|665665|recalled|105|137|san francisco giants recalled lhp reiver sanmartin from sacramento river cats",
-      "from_team": "Triple-A Sacramento",
-      "player": "Reiver Sanmartin",
-      "post_text": "SF recalled LHP Reiver Sanmartin from Triple-A Sacramento\nSAC season: 27.2 IP, 3.25 ERA \u00b7 23.6% K, 3.6% BB",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtjlqpavnt2r",
-      "recorded_at": "2026-08-20T15:46:45.288704+00:00",
-      "to_team": "San Francisco",
-      "transaction_id": 938602,
-      "type": "recalled"
-    },
-    {
-      "effective_date": "2026-08-20",
-      "event_key": "2026-08-20|823185|assignment|461|3410|ss zane zielinski assigned to richmond flying squirrels from eugene emeralds",
-      "from_team": "High-A Eugene",
-      "player": "Zane Zielinski",
-      "post_text": "SS Zane Zielinski \u2192 Double-A Richmond\nFrom High-A Eugene\nEUG season: .258/.343/.314 in 184 PA\nLast 14d: .108/.175/.162 in 41 PA",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtk7jcocgc2l",
-      "recorded_at": "2026-08-20T21:40:32.062258+00:00",
-      "to_team": "Double-A Richmond",
-      "transaction_id": 938666,
-      "type": "assignment"
-    },
-    {
-      "effective_date": "2026-08-20",
-      "event_key": "2026-08-20|694552|il_placed|0|3410|richmond flying squirrels placed 1b jack payton on 7-day injured list",
-      "from_team": "",
-      "player": "Jack Payton",
-      "post_text": "Richmond\n\u2022 placed 1B Jack Payton on the 7-day IL.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtk7jdvdq32m",
-      "recorded_at": "2026-08-20T21:40:33.341127+00:00",
-      "to_team": "Double-A Richmond",
-      "transaction_id": 938665,
-      "type": "il_placed"
-    },
-    {
-      "effective_date": "2026-08-21",
-      "event_key": "2026-08-21|835227|assignment|408|476|of peyton bonds assigned to san jose giants from acl giants",
-      "from_team": "ACL Giants",
-      "player": "Peyton Bonds",
-      "post_text": "San Jose\n\u2022 OF Peyton Bonds \u2192 Low-A San Jose from ACL Giants.\n\u2022 2B Luke Nixon \u2192 Low-A San Jose from ACL Giants.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtmt7odyn726",
-      "recorded_at": "2026-08-21T22:38:23.081594+00:00",
-      "to_team": "Low-A San Jose",
-      "transaction_id": 938841,
-      "type": "assignment"
-    },
-    {
-      "effective_date": "2026-08-21",
-      "event_key": "2026-08-21|823352|assignment|408|476|2b luke nixon assigned to san jose giants from acl giants",
-      "from_team": "ACL Giants",
-      "player": "Luke Nixon",
-      "post_text": "San Jose\n\u2022 OF Peyton Bonds \u2192 Low-A San Jose from ACL Giants.\n\u2022 2B Luke Nixon \u2192 Low-A San Jose from ACL Giants.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtmt7odyn726",
-      "recorded_at": "2026-08-21T22:38:23.081612+00:00",
-      "to_team": "Low-A San Jose",
-      "transaction_id": 938842,
-      "type": "assignment"
-    },
-    {
-      "effective_date": "2026-08-21",
-      "event_key": "2026-08-21|691769|other|0|105|sacramento river cats activated lhp philip abner",
-      "from_team": "",
-      "player": "Philip Abner",
-      "post_text": "Sacramento\n\u2022 activated LHP Philip Abner.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtn5s7sw2i26",
-      "recorded_at": "2026-08-22T01:47:42.788772+00:00",
-      "to_team": "Triple-A Sacramento",
-      "transaction_id": 938876,
-      "type": "other"
-    },
-    {
-      "effective_date": "2026-08-19",
-      "event_key": "2026-08-19|836072|other|0|476|san jose giants transferred rhp garrett langrell from 7-day injured list to 60-day injured list",
-      "from_team": "",
-      "player": "Garrett Langrell",
-      "post_text": "San Jose\n\u2022 transferred RHP Garrett Langrell from the 7-day IL to the 60-day IL.\n\nRichmond\n\u2022 transferred LHP Tyler Switalski from the 7-day IL to the 60-day IL.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtolxj6yl22j",
-      "recorded_at": "2026-08-22T15:33:52.514290+00:00",
-      "to_team": "Low-A San Jose",
-      "transaction_id": 938902,
-      "type": "other"
-    },
-    {
-      "effective_date": "2026-08-21",
-      "event_key": "2026-08-21|802000|other|0|3410|richmond flying squirrels transferred lhp tyler switalski from 7-day injured list to 60-day injured list",
-      "from_team": "",
-      "player": "Tyler Switalski",
-      "post_text": "San Jose\n\u2022 transferred RHP Garrett Langrell from the 7-day IL to the 60-day IL.\n\nRichmond\n\u2022 transferred LHP Tyler Switalski from the 7-day IL to the 60-day IL.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtolxj6yl22j",
-      "recorded_at": "2026-08-22T15:33:52.514300+00:00",
-      "to_team": "Double-A Richmond",
-      "transaction_id": 938903,
-      "type": "other"
-    },
-    {
       "effective_date": "2026-08-22",
       "event_key": "2026-08-22|657424|rehab|137|105|san francisco giants sent lhp matt gage on a rehab assignment to sacramento river cats",
       "from_team": "San Francisco",
@@ -2400,6 +2304,102 @@
       "to_team": "Triple-A Sacramento",
       "transaction_id": 951220,
       "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-28",
+      "event_key": "2026-11-28|641511|assignment|0|105|c jason delay assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Jason Delay",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471669+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951819,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-28",
+      "event_key": "2026-11-28|642770|assignment|0|105|rhp javy guerra assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Javy Guerra",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471683+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951825,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-28",
+      "event_key": "2026-11-28|677060|assignment|0|105|2b chad stevens assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Chad Stevens",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471688+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951832,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-29",
+      "event_key": "2026-11-29|592858|assignment|0|105|rhp rowan wick assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Rowan Wick",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471691+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951834,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-11-30",
+      "event_key": "2026-11-30|683232|assignment|0|105|rhp nick mears assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Nick Mears",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471695+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951829,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-12-01",
+      "event_key": "2026-12-01|608032|assignment|0|105|rhp carlos est\u00e9vez assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Carlos Est\u00e9vez",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471698+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951821,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-12-01",
+      "event_key": "2026-12-01|543238|assignment|0|105|lhp anthony gose assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Anthony Gose",
+      "post_text": "Sacramento\n\u2022 C Jason Delay \u2192 Triple-A Sacramento.\n\u2022 RHP Javy Guerra \u2192 Triple-A Sacramento.\n\u2022 2B Chad Stevens \u2192 Triple-A Sacramento.\n\u2022 RHP Rowan Wick \u2192 Triple-A Sacramento.\n\u2022 RHP Nick Mears \u2192 Triple-A Sacramento.\n\u2022 RHP Carlos Est\u00e9vez \u2192 Triple-A Sacramento.\n\u2022 LHP Anthony Gose \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67abgws2i",
+      "recorded_at": "2026-12-03T11:27:11.471701+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951823,
+      "type": "assignment"
+    },
+    {
+      "effective_date": "2026-12-01",
+      "event_key": "2026-12-01|677870|assignment|0|105|ss leo jim\u00e9nez assigned to sacramento river cats",
+      "from_team": "",
+      "player": "Leo Jim\u00e9nez",
+      "post_text": "Sacramento (cont.)\n\u2022 SS Leo Jim\u00e9nez \u2192 Triple-A Sacramento.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n3r67biyi623",
+      "recorded_at": "2026-12-03T11:27:12.767886+00:00",
+      "to_team": "Triple-A Sacramento",
+      "transaction_id": 951827,
+      "type": "assignment"
     }
   ],
   "seen_event_keys": [
@@ -2455,7 +2455,15 @@
     "2026-11-20|814006|assignment|0|408|rhp cole stokes assigned to acl giants",
     "2026-11-26|682674|assignment|0|105|lf victor bericoto assigned to sacramento river cats",
     "2026-11-26|682992|assignment|0|105|lhp erik rivera assigned to sacramento river cats",
-    "2026-11-26|685744|assignment|0|105|cf kenedy corona assigned to sacramento river cats"
+    "2026-11-26|685744|assignment|0|105|cf kenedy corona assigned to sacramento river cats",
+    "2026-11-28|641511|assignment|0|105|c jason delay assigned to sacramento river cats",
+    "2026-11-28|642770|assignment|0|105|rhp javy guerra assigned to sacramento river cats",
+    "2026-11-28|677060|assignment|0|105|2b chad stevens assigned to sacramento river cats",
+    "2026-11-29|592858|assignment|0|105|rhp rowan wick assigned to sacramento river cats",
+    "2026-11-30|683232|assignment|0|105|rhp nick mears assigned to sacramento river cats",
+    "2026-12-01|543238|assignment|0|105|lhp anthony gose assigned to sacramento river cats",
+    "2026-12-01|608032|assignment|0|105|rhp carlos est\u00e9vez assigned to sacramento river cats",
+    "2026-12-01|677870|assignment|0|105|ss leo jim\u00e9nez assigned to sacramento river cats"
   ],
   "seen_transaction_ids": [
     928051,
@@ -2837,7 +2845,15 @@
     950792,
     951215,
     951218,
-    951220
+    951220,
+    951819,
+    951821,
+    951823,
+    951825,
+    951827,
+    951829,
+    951832,
+    951834
   ],
-  "updated_at": "2026-11-26T15:06:16.262486+00:00"
+  "updated_at": "2026-12-03T11:27:12.767951+00:00"
 }
