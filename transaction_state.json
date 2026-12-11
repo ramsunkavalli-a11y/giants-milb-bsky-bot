@@ -2,18 +2,6 @@
   "bootstrapped": true,
   "recent_events": [
     {
-      "effective_date": "2026-08-22",
-      "event_key": "2026-08-22|657424|rehab|137|105|san francisco giants sent lhp matt gage on a rehab assignment to sacramento river cats",
-      "from_team": "San Francisco",
-      "player": "Matt Gage",
-      "post_text": "Sacramento\n\u2022 sent LHP Matt Gage on a rehab assignment to Sacramento River Cats.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtposs3gpv2r",
-      "recorded_at": "2026-08-23T01:57:35.032660+00:00",
-      "to_team": "Triple-A Sacramento",
-      "transaction_id": 939007,
-      "type": "rehab"
-    },
-    {
       "effective_date": "2026-08-23",
       "event_key": "2026-08-23|683679|rehab|137|105|san francisco giants sent c jesus rodriguez on a rehab assignment to sacramento river cats",
       "from_team": "San Francisco",
@@ -2400,10 +2388,21 @@
       "to_team": "Triple-A Sacramento",
       "transaction_id": 951827,
       "type": "assignment"
+    },
+    {
+      "effective_date": "2026-12-11",
+      "event_key": "2026-12-11|845288|assignment|0|615|lhp diego meza assigned to dsl giants orange",
+      "from_team": "",
+      "player": "Diego Meza",
+      "post_text": "DSL Giants\n\u2022 LHP Diego Meza \u2192 DSL Giants.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n4gb6ewjne2r",
+      "recorded_at": "2026-12-11T20:46:18.503492+00:00",
+      "to_team": "DSL Giants",
+      "transaction_id": 952448,
+      "type": "assignment"
     }
   ],
   "seen_event_keys": [
-    "2026-10-24|844410|assignment|0|615|of ruben bocio assigned to dsl giants orange",
     "2026-10-27|824714|assignment|0|105|rhp spencer bauer assigned to sacramento river cats",
     "2026-10-29|657424|other|137|105|san francisco giants sent lhp matt gage outright to sacramento river cats",
     "2026-10-29|671345|other|137|105|san francisco giants sent rhp jason foley outright to sacramento river cats",
@@ -2463,7 +2462,8 @@
     "2026-11-30|683232|assignment|0|105|rhp nick mears assigned to sacramento river cats",
     "2026-12-01|543238|assignment|0|105|lhp anthony gose assigned to sacramento river cats",
     "2026-12-01|608032|assignment|0|105|rhp carlos est\u00e9vez assigned to sacramento river cats",
-    "2026-12-01|677870|assignment|0|105|ss leo jim\u00e9nez assigned to sacramento river cats"
+    "2026-12-01|677870|assignment|0|105|ss leo jim\u00e9nez assigned to sacramento river cats",
+    "2026-12-11|845288|assignment|0|615|lhp diego meza assigned to dsl giants orange"
   ],
   "seen_transaction_ids": [
     928051,
@@ -2853,7 +2853,8 @@
     951827,
     951829,
     951832,
-    951834
+    951834,
+    952448
   ],
-  "updated_at": "2026-12-03T11:27:12.767951+00:00"
+  "updated_at": "2026-12-11T20:46:18.503550+00:00"
 }
