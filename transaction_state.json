@@ -2,18 +2,6 @@
   "bootstrapped": true,
   "recent_events": [
     {
-      "effective_date": "2026-08-23",
-      "event_key": "2026-08-23|683679|rehab|137|105|san francisco giants sent c jesus rodriguez on a rehab assignment to sacramento river cats",
-      "from_team": "San Francisco",
-      "player": "Jesus Rodriguez",
-      "post_text": "Sacramento\n\u2022 sent C Jesus Rodriguez on a rehab assignment to Sacramento River Cats.",
-      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3mtrh66mnvy2o",
-      "recorded_at": "2026-08-23T18:46:06.805004+00:00",
-      "to_team": "Triple-A Sacramento",
-      "transaction_id": 939101,
-      "type": "rehab"
-    },
-    {
       "effective_date": "2026-08-24",
       "event_key": "2026-08-24|683363|optioned|137|105|san francisco giants optioned lhp matt wilkinson to sacramento river cats",
       "from_team": "San Francisco",
@@ -2400,51 +2388,21 @@
       "to_team": "DSL Giants",
       "transaction_id": 952448,
       "type": "assignment"
+    },
+    {
+      "effective_date": "2026-12-30",
+      "event_key": "2026-12-30|845440|assignment|0|2134|of lisandro sanchez assigned to dsl giants black",
+      "from_team": "",
+      "player": "Lisandro Sanchez",
+      "post_text": "DSL Giants\n\u2022 OF Lisandro Sanchez \u2192 DSL Giants.",
+      "post_uri": "at://did:plc:khlz7uzgh22g6ztcxqgugxay/app.bsky.feed.post/3n5w3qwuwkw2f",
+      "recorded_at": "2026-12-30T21:17:06.313709+00:00",
+      "to_team": "DSL Giants",
+      "transaction_id": 953470,
+      "type": "assignment"
     }
   ],
   "seen_event_keys": [
-    "2026-10-27|824714|assignment|0|105|rhp spencer bauer assigned to sacramento river cats",
-    "2026-10-29|657424|other|137|105|san francisco giants sent lhp matt gage outright to sacramento river cats",
-    "2026-10-29|671345|other|137|105|san francisco giants sent rhp jason foley outright to sacramento river cats",
-    "2026-10-29|678545|other|137|105|san francisco giants sent 2b osleivis basabe outright to sacramento river cats",
-    "2026-10-30|668800|other|137|105|san francisco giants sent c andrew knizner outright to sacramento river cats",
-    "2026-11-02|622459|other|0|105|rhp cristian alvarado elected free agency",
-    "2026-11-02|657424|other|0|105|lhp matt gage elected free agency",
-    "2026-11-02|668800|other|0|105|c andrew knizner elected free agency",
-    "2026-11-02|669270|other|0|105|rhp joel kuhnel elected free agency",
-    "2026-11-02|669270|other|137|105|san francisco giants sent rhp joel kuhnel outright to sacramento river cats",
-    "2026-11-02|671117|other|0|105|2b darren baker elected free agency",
-    "2026-11-02|675920|other|137|105|san francisco giants sent lhp seth lonsway outright to sacramento river cats",
-    "2026-11-02|678545|other|0|105|2b osleivis basabe elected free agency",
-    "2026-11-02|678576|other|0|105|rhp wilkin ramos elected free agency",
-    "2026-11-02|678760|other|0|105|ss eddys leonard elected free agency",
-    "2026-11-02|681924|other|0|105|rhp r.j. dabovich elected free agency",
-    "2026-11-02|686823|other|0|105|lf will brennan elected free agency",
-    "2026-11-02|686846|il_activated|0|105|sacramento river cats activated lhp reggie crawford from 60-day injured list",
-    "2026-11-02|691263|other|0|3410|lhp esmerlin vinicio elected free agency",
-    "2026-11-02|692024|other|0|105|rhp alex carrillo elected free agency",
-    "2026-11-02|692348|other|0|105|ss aeverson arteaga elected free agency",
-    "2026-11-02|692352|other|0|3410|rhp manuel mercedes elected free agency",
-    "2026-11-02|692366|other|0|3410|c onil perez elected free agency",
-    "2026-11-02|692374|other|0|461|of jose ramos elected free agency",
-    "2026-11-02|693812|other|0|408|rhp marlon franco elected free agency",
-    "2026-11-02|701241|il_activated|0|461|eugene emeralds activated rhp josh bostick from 60-day injured list",
-    "2026-11-02|801967|assignment|0|476|lhp tony neubeck assigned to san jose giants",
-    "2026-11-02|802000|il_activated|0|3410|richmond flying squirrels activated lhp tyler switalski from 60-day injured list",
-    "2026-11-02|802609|il_activated|0|105|sacramento river cats activated lhp john michael bertrand from full-season injured list",
-    "2026-11-02|809779|il_activated|0|2134|dsl giants black activated ss anthony tandron from 60-day injured list",
-    "2026-11-02|816403|il_activated|0|408|acl giants activated rhp dilan fernandez from 60-day injured list",
-    "2026-11-02|825095|other|0|476|san jose giants activated rhp drake george",
-    "2026-11-02|828182|il_activated|0|408|acl giants activated rhp reid worley from full-season injured list",
-    "2026-11-02|829815|il_activated|0|615|dsl giants orange activated lhp winkel del rosario from 60-day injured list",
-    "2026-11-02|831981|il_activated|0|2134|dsl giants black activated rhp jose de la rosa from 60-day injured list",
-    "2026-11-03|703903|released|0|615|dsl giants orange released rhp fernando estrella",
-    "2026-11-03|815210|released|0|2134|dsl giants black released rhp delvis heredia",
-    "2026-11-03|821610|released|0|615|dsl giants orange released ss juan colorado",
-    "2026-11-03|821652|released|0|2134|dsl giants black released 2b boris sarduy",
-    "2026-11-03|821758|released|0|615|dsl giants orange released ss jeyson moya",
-    "2026-11-03|835950|released|0|615|dsl giants orange released rhp gerson rivero",
-    "2026-11-13|691263|assignment|0|461|lhp esmerlin vinicio assigned to eugene emeralds",
     "2026-11-15|700183|assignment|0|105|rhp blake holub assigned to sacramento river cats",
     "2026-11-15|815132|assignment|0|408|rhp gavin perry assigned to acl giants",
     "2026-11-16|625510|assignment|0|105|rhp erick mejia assigned to sacramento river cats",
@@ -2463,7 +2421,8 @@
     "2026-12-01|543238|assignment|0|105|lhp anthony gose assigned to sacramento river cats",
     "2026-12-01|608032|assignment|0|105|rhp carlos est\u00e9vez assigned to sacramento river cats",
     "2026-12-01|677870|assignment|0|105|ss leo jim\u00e9nez assigned to sacramento river cats",
-    "2026-12-11|845288|assignment|0|615|lhp diego meza assigned to dsl giants orange"
+    "2026-12-11|845288|assignment|0|615|lhp diego meza assigned to dsl giants orange",
+    "2026-12-30|845440|assignment|0|2134|of lisandro sanchez assigned to dsl giants black"
   ],
   "seen_transaction_ids": [
     928051,
@@ -2854,7 +2813,8 @@
     951829,
     951832,
     951834,
-    952448
+    952448,
+    953470
   ],
-  "updated_at": "2026-12-11T20:46:18.503550+00:00"
+  "updated_at": "2026-12-30T21:17:06.313761+00:00"
 }
